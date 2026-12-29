@@ -48,7 +48,7 @@
         "prettier": "^3.10.3",
         "ts-patch": "^3.3.0",
         "tsc-alias": "^1.9.12",
-        "typescript": "^5.9.3",
+        "typescript": "^7.1.2",
         "vitest": "^4.1.12"
     },
     "dependencies": {
