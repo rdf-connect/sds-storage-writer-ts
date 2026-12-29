@@ -53,7 +53,7 @@
     },
     "dependencies": {
         "async-await-mutex-lock": "^1.0.12",
-        "mongodb": "^7.10.1",
+        "mongodb": "^8.0.0",
         "n3": "^2.13.12",
         "rdf-canonize": "^5.0.0",
         "rdf-lens": "^2.3.0",
